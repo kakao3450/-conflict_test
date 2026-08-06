@@ -1,4 +1,7 @@
+<<<<<<<<< Temporary merge branch 1
 메인
 asdasd
+=========
 수정한 메인브랜치
 bbb
+>>>>>>>>> Temporary merge branch 2
